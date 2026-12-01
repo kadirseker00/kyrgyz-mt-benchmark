@@ -1,0 +1,22 @@
+# API keys - never commit
+.env
+
+# macOS
+.DS_Store
+Icon
+
+# Temp files
+~$*
+
+# Paper source (submitted separately)
+paper/
+
+# Tool-specific
+.claude/
+
+# Internal working files
+!better_than_expert_RU.md
+ai_detection_analysis.ipynb
+problematic_translations_detailed.xlsx
+retranslate_changes.ipynb
+reference_mismatch_analysis.ipynb
