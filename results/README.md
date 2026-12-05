@@ -8,7 +8,7 @@ Agreement of the six automatic metrics with the structured expert verdicts on th
 
 | Column | Meaning |
 |---|---|
-| `scenario` | `main`: all 270 outputs; `excluding_source_or_reference_problem`: outputs for which an assessor flagged a source or reference problem removed; `excluding_qwen_2.5_72b`: Qwen 2.5 72B outputs removed; `style_within_meaning_preserved`: outputs that preserved the meaning, style problem vs. no style problem |
+| `scenario` | `main`: all 270 outputs; `excluding_qwen_2.5_72b`: Qwen 2.5 72B outputs removed; `style_within_meaning_preserved`: outputs that preserved the meaning, style problem vs. no style problem |
 | `language` | `Pooled`, `TR`, `EN` or `RU` |
 | `outcome` | `meaning`: meaning preserved (Correct or Acceptable) vs. meaning error (Partial error or Completely wrong); `style`: no style problem vs. style problem |
 | `n`, `source_sentences`, `n_positive` | Outputs, distinct source sentences and outputs in the positive class (meaning preserved, or no style problem) |
