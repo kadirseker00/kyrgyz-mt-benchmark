@@ -3,7 +3,7 @@
 This repository contains the dataset, system outputs, scores, expert assessment and code for the paper:
 
 > **Are LLMs Reliable for Low-Resource Machine Translation? Expert-Driven Error Analysis for Kyrgyz**  
-> Abdulkadir Şeker, Serdar Dağıstan, Döölötbek Eshkenov, Gülsanam Abduvaliyeva, Nurgül Karıbekova  
+> Abdulkadir Şeker, Serdar Dağıstan, Doolotbek Eshkenov, Gülsanam Abduvaliyeva, Nurgül Karıbekova  
 > Kyrgyz-Turkish Manas University  
 > *Under review at Natural Language Processing (Cambridge University Press)*
 
@@ -127,7 +127,7 @@ If you use this dataset or code, please cite:
 
 ```bibtex
 @article{seker2026kyrgyz,
-  author  = {Şeker, Abdulkadir and Dağıstan, Serdar and Eshkenov, Döölötbek
+  author  = {Şeker, Abdulkadir and Dağıstan, Serdar and Eshkenov, Doolotbek
              and Abduvaliyeva, Gülsanam and Karıbekova, Nurgül},
   title   = {Are {LLMs} Reliable for Low-Resource Machine Translation?
              Expert-Driven Error Analysis for {Kyrgyz}},
