@@ -80,11 +80,16 @@ The error rates describe the purposively sampled, difficult items, not the full 
 ├── evaluation_results.xlsx             # Scores and summary tables
 ├── translate_benchmark.ipynb           # LLM translation pipeline (OpenRouter)
 ├── deepl_translate.ipynb               # DeepL translation via the web interface (Playwright)
-├── Comparisons.ipynb                   # Metric computation, comparisons and figures
-├── Dataset_Analysis.ipynb              # Dataset and request statistics
+├── Comparisons.ipynb                   # Metric computation, result tables and figures
+├── Dataset_Analysis.ipynb              # Dataset statistics, response time and token usage
 ├── expert_review_guide.pdf             # Guide of the first expert review round (in Turkish)
-└── round2/release/expert_assessment.xlsx  # Guide and anonymised structured expert verdicts (TR/EN/RU)
+├── round2/release/expert_assessment.xlsx  # Guide and anonymised structured expert verdicts (TR/EN/RU)
+└── results/
+    ├── metric_expert_agreement.csv     # Metrics vs. expert verdicts, incl. sensitivity analyses (Section 5.2)
+    └── system_comparisons.csv          # Paired COMET comparisons, 36 system pairs, Holm-adjusted (Section 7.2)
 ```
+
+Column definitions for the result tables are given in [`results/README.md`](results/README.md).
 
 `news_llm_translate.xlsx` also contains LLM outputs for target languages that are not part of the benchmark; only Turkish, English and Russian are evaluated.
 
